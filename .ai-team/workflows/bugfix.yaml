@@ -1,0 +1,53 @@
+name: Bugfix Workflow
+description: Workflow for diagnosing and fixing bugs
+
+steps:
+  - name: Diagnose
+    role: builder
+    actions:
+      - Reproduce the bug
+      - Identify root cause
+      - Determine affected components
+      - Assess impact and severity
+    outputs:
+      - Root cause analysis
+      - Fix approach
+
+  - name: Fix
+    role: builder
+    actions:
+      - Create bugfix branch
+      - Implement the fix
+      - Add regression test covering the bug
+      - Verify fix resolves the issue
+    outputs:
+      - Fix code with regression test
+      - Pull request
+
+  - name: Validate
+    role: validator
+    actions:
+      - Verify bug is resolved
+      - Run regression test suite
+      - Check for side effects
+    outputs:
+      - Test results
+      - Validation sign-off
+
+  - name: Review
+    role: reviewer
+    actions:
+      - Review fix correctness
+      - Verify regression test quality
+      - Approve or request changes
+    outputs:
+      - Review feedback
+      - Approval status
+
+  - name: Deploy
+    role: operator
+    actions:
+      - Merge and deploy fix
+      - Monitor for recurrence
+    outputs:
+      - Deployment confirmation

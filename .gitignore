@@ -1,0 +1,35 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.codex
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Root deps / build
+node_modules/
+
+# App workspace
+app/.git/
+app/node_modules/
+app/.next/
+app/out/
+app/build/
+app/coverage/
+app/.vercel/
+app/.env*
+app/*.tsbuildinfo
+app/next-env.d.ts
+
+# Local runtime data
+/data/
+/legacy-data/
+*.db
+*.db-shm
+*.db-wal

@@ -1,0 +1,58 @@
+name: Feature Workflow
+description: End-to-end workflow for implementing a new feature
+
+steps:
+  - name: Design
+    role: architect
+    actions:
+      - Review requirements and acceptance criteria
+      - Define technical approach and component design
+      - Identify dependencies and risks
+      - Document architecture decisions
+    outputs:
+      - Technical design document
+      - Updated architecture diagrams (if needed)
+
+  - name: Implement
+    role: builder
+    actions:
+      - Create feature branch
+      - Implement feature according to design
+      - Write unit and integration tests
+      - Ensure coding standards compliance
+    outputs:
+      - Feature code with tests
+      - Pull request
+
+  - name: Validate
+    role: validator
+    actions:
+      - Run full test suite
+      - Verify acceptance criteria
+      - Test edge cases and error scenarios
+      - Check for regressions
+    outputs:
+      - Test results
+      - Validation report
+
+  - name: Review
+    role: reviewer
+    actions:
+      - Review code quality and correctness
+      - Check standards compliance
+      - Verify test coverage
+      - Approve or request changes
+    outputs:
+      - Review feedback
+      - Approval status
+
+  - name: Deploy
+    role: operator
+    actions:
+      - Merge to main branch
+      - Deploy to staging environment
+      - Run smoke tests
+      - Promote to production
+    outputs:
+      - Deployment confirmation
+      - Health check results

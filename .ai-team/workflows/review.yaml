@@ -1,0 +1,42 @@
+name: Review Workflow
+description: Standard code review process
+
+steps:
+  - name: Prepare
+    role: reviewer
+    actions:
+      - Read the PR description and linked task brief
+      - Understand the context and goals of the change
+      - Review the diff at a high level
+    outputs:
+      - Initial assessment
+
+  - name: Review Code
+    role: reviewer
+    actions:
+      - Check correctness and logic
+      - Verify adherence to coding standards
+      - Look for security vulnerabilities
+      - Assess performance implications
+      - Review error handling
+    outputs:
+      - Line-level comments
+
+  - name: Review Tests
+    role: reviewer
+    actions:
+      - Verify test coverage for changes
+      - Check test quality and edge cases
+      - Ensure tests are maintainable
+    outputs:
+      - Test feedback
+
+  - name: Summarize
+    role: reviewer
+    actions:
+      - Provide overall assessment
+      - List required changes vs suggestions
+      - Approve, request changes, or comment
+    outputs:
+      - Review summary
+      - Approval decision

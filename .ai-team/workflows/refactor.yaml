@@ -1,0 +1,45 @@
+name: Refactor Workflow
+description: Workflow for improving code structure without changing behavior
+
+steps:
+  - name: Plan
+    role: architect
+    actions:
+      - Identify refactoring scope and goals
+      - Assess risk and impact
+      - Define success criteria
+      - Ensure adequate test coverage exists before refactoring
+    outputs:
+      - Refactoring plan
+      - Risk assessment
+
+  - name: Refactor
+    role: builder
+    actions:
+      - Create refactor branch
+      - Apply refactoring in small, testable increments
+      - Run tests after each increment
+      - Ensure no behavior changes
+    outputs:
+      - Refactored code
+      - Pull request
+
+  - name: Validate
+    role: validator
+    actions:
+      - Run full test suite
+      - Verify no behavior changes
+      - Check performance is not degraded
+    outputs:
+      - Test results
+      - Performance comparison
+
+  - name: Review
+    role: reviewer
+    actions:
+      - Review refactoring quality
+      - Verify improved maintainability
+      - Confirm no behavior changes
+    outputs:
+      - Review feedback
+      - Approval status
